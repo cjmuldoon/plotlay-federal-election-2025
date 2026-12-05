@@ -1,0 +1,220 @@
+{
+ "seats": 150,
+ "parties": {
+  "Labor": 94,
+  "Liberal": 18,
+  "Liberal National": 16,
+  "Independent": 10,
+  "Nationals": 9,
+  "Katter's Australian Party": 1,
+  "Greens": 1,
+  "Centre Alliance": 1
+ },
+ "swing_to_labor_seats": 121,
+ "swing_mean": 3.15,
+ "swing_median": 3.48,
+ "tpp_labor_median": 56.83,
+ "redrawn": 73,
+ "with_census": 77,
+ "closest": [
+  {
+   "name": "Bradfield",
+   "party_group": "Independent",
+   "member": "Nicolette Boele",
+   "margin": 0.01,
+   "tcp_runner_up": "Liberal"
+  },
+  {
+   "name": "Goldstein",
+   "party_group": "Liberal",
+   "member": "Tim Wilson",
+   "margin": 0.08,
+   "tcp_runner_up": "Independent"
+  },
+  {
+   "name": "Longman",
+   "party_group": "Liberal National",
+   "member": "Terry Young",
+   "margin": 0.11,
+   "tcp_runner_up": "Labor"
+  },
+  {
+   "name": "Bean",
+   "party_group": "Labor",
+   "member": "David Smith",
+   "margin": 0.34,
+   "tcp_runner_up": "Independent"
+  },
+  {
+   "name": "Bullwinkel",
+   "party_group": "Labor",
+   "member": "Trish Cook",
+   "margin": 0.51,
+   "tcp_runner_up": "Liberal"
+  },
+  {
+   "name": "Kooyong",
+   "party_group": "Independent",
+   "member": "Monique Ryan",
+   "margin": 0.67,
+   "tcp_runner_up": "Liberal"
+  },
+  {
+   "name": "Fremantle",
+   "party_group": "Labor",
+   "member": "Josh Wilson",
+   "margin": 0.69,
+   "tcp_runner_up": "Independent"
+  },
+  {
+   "name": "Menzies",
+   "party_group": "Labor",
+   "member": "Gabriel Ng",
+   "margin": 1.08,
+   "tcp_runner_up": "Liberal"
+  }
+ ],
+ "biggest_swing_to_labor": [
+  {
+   "name": "Braddon",
+   "party_group": "Labor",
+   "tpp_swing": 15.23
+  },
+  {
+   "name": "Fowler",
+   "party_group": "Independent",
+   "tpp_swing": 12.29
+  },
+  {
+   "name": "Lyons",
+   "party_group": "Labor",
+   "tpp_swing": 10.66
+  },
+  {
+   "name": "Leichhardt",
+   "party_group": "Labor",
+   "tpp_swing": 9.5
+  },
+  {
+   "name": "Bass",
+   "party_group": "Labor",
+   "tpp_swing": 9.44
+  },
+  {
+   "name": "Bruce",
+   "party_group": "Labor",
+   "tpp_swing": 9.31
+  }
+ ],
+ "biggest_swing_away": [
+  {
+   "name": "Solomon",
+   "party_group": "Labor",
+   "tpp_swing": -7.09
+  },
+  {
+   "name": "O'Connor",
+   "party_group": "Liberal",
+   "tpp_swing": -6.59
+  },
+  {
+   "name": "Flynn",
+   "party_group": "Liberal National",
+   "tpp_swing": -6.42
+  },
+  {
+   "name": "Durack",
+   "party_group": "Liberal",
+   "tpp_swing": -5.49
+  },
+  {
+   "name": "Canning",
+   "party_group": "Liberal",
+   "tpp_swing": -5.35
+  },
+  {
+   "name": "Riverina",
+   "party_group": "Nationals",
+   "tpp_swing": -2.91
+  }
+ ],
+ "corr_age_tpp": -0.48,
+ "corr_income_tpp": 0.49,
+ "swing_blank": [
+  "Bendigo",
+  "Nicholls",
+  "Brisbane"
+ ],
+ "changed_hands": [
+  {
+   "name": "Calare",
+   "party_2022": "Nationals",
+   "party_group": "Independent"
+  },
+  {
+   "name": "Bonner",
+   "party_2022": "Liberal National",
+   "party_group": "Labor"
+  },
+  {
+   "name": "Brisbane",
+   "party_2022": "Greens",
+   "party_group": "Labor"
+  },
+  {
+   "name": "Dickson",
+   "party_2022": "Liberal National",
+   "party_group": "Labor"
+  },
+  {
+   "name": "Forde",
+   "party_2022": "Liberal National",
+   "party_group": "Labor"
+  },
+  {
+   "name": "Griffith",
+   "party_2022": "Greens",
+   "party_group": "Labor"
+  },
+  {
+   "name": "Leichhardt",
+   "party_2022": "Liberal National",
+   "party_group": "Labor"
+  },
+  {
+   "name": "Petrie",
+   "party_2022": "Liberal National",
+   "party_group": "Labor"
+  },
+  {
+   "name": "Sturt",
+   "party_2022": "Liberal",
+   "party_group": "Labor"
+  },
+  {
+   "name": "Bass",
+   "party_2022": "Liberal",
+   "party_group": "Labor"
+  },
+  {
+   "name": "Braddon",
+   "party_2022": "Liberal",
+   "party_group": "Labor"
+  }
+ ],
+ "youngest_10_tpp_median": 61.1,
+ "oldest_10_tpp_median": 43.1,
+ "age_quartiles_tpp": [
+  61.8,
+  55.0,
+  56.6,
+  43.5
+ ],
+ "age_quartile_bounds": [
+  32.0,
+  37.0,
+  40.0,
+  43.0,
+  51.0
+ ]
+}

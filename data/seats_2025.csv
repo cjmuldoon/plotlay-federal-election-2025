@@ -1,0 +1,151 @@
+code,name,party_group,member,tpp_labor_pct,tpp_swing,margin,tcp_runner_up,enrolment,from_2021,same_people_pct,redrawn,party_2022,median_age,median_household_income_weekly
+101,Banks,Labor,Zhi Soon,52.39,5.03,2.39,Liberal,119323,101,84.3,True,,,
+102,Barton,Labor,Ash Ambihaipahar,66.0,4.01,16.0,Liberal,120761,102,78.8,True,,,
+103,Bennelong,Labor,Jerome Laxale,59.26,9.3,9.26,Liberal,125953,103,67.9,True,,,
+104,Berowra,Liberal,Julian Leeser,48.37,5.93,1.63,Labor,130869,104,71.9,True,,,
+105,Blaxland,Labor,Jason Clare,71.9,8.86,21.9,Liberal,116715,105,51.5,True,,,
+106,Bradfield,Independent,Nicolette Boele,45.05,1.18,0.01,Liberal,126860,106,72.4,True,,,
+107,Calare,Independent,Andrew Gee,37.74,3.19,6.78,Nationals,124664,107,100.0,False,Nationals,40.0,1493.0
+108,Chifley,Labor,Ed Husic,69.83,6.18,19.83,Liberal,116648,108,86.8,True,,,
+109,Cook,Liberal,Simon Kennedy,42.81,4.43,7.19,Labor,118855,109,80.4,True,,,
+110,Cowper,Nationals,Pat Conaghan,40.92,0.45,2.54,Independent,131639,110,98.1,False,Nationals,47.0,1219.0
+111,Cunningham,Labor,Alison Byrnes,67.52,2.45,17.52,Liberal,132139,111,90.9,True,,,
+112,Dobell,Labor,Emma Mcbride,59.43,2.87,9.43,Liberal,122541,112,99.8,False,Labor,41.0,1509.0
+113,Eden-Monaro,Labor,Kristy Mcbain,57.21,1.13,7.21,Liberal,121376,113,79.2,True,,,
+114,Farrer,Liberal,Sussan Ley,37.11,3.46,6.19,Independent,123752,114,100.0,False,Liberal,42.0,1390.0
+115,Fowler,Independent,Dai Le,68.19,12.29,2.68,Labor,119951,115,96.3,False,Independent,38.0,1403.0
+116,Gilmore,Labor,Fiona Phillips,55.13,4.96,5.13,Liberal,128995,116,98.6,False,Labor,49.0,1293.0
+117,Grayndler,Labor,Anthony Albanese,80.18,3.55,16.86,Greens,125552,117,70.9,True,,,
+118,Greenway,Labor,Michelle Rowland,63.76,5.82,13.76,Liberal,118906,118,74.3,True,,,
+119,Hughes,Labor,David Moncrieff,53.06,6.52,3.06,Liberal,114887,119,74.1,True,,,
+120,Hume,Liberal,Angus Taylor,41.94,-1.19,8.06,Labor,117449,120,67.3,True,,,
+121,Hunter,Labor,Dan Repacholi,59.48,4.7,9.04,One Nation,132184,121,87.2,True,,,
+122,Kingsford Smith,Labor,Matt Thistlethwaite,67.19,3.88,17.19,Liberal,117399,122,91.5,True,,,
+123,Lindsay,Liberal,Melissa Mcintosh,47.22,3.33,2.78,Labor,121306,123,92.6,True,,,
+124,Lyne,Nationals,Alison Penfold,40.22,4.02,9.78,Labor,129584,124,100.0,False,Nationals,51.0,1173.0
+125,Macarthur,Labor,Mike Freelander,65.61,5.85,15.61,Liberal,115008,125,75.7,True,,,
+126,Mackellar,Independent,Sophie Scamps,46.34,4.21,5.66,Liberal,129339,126,88.0,True,,,
+127,Macquarie,Labor,Susan Templeman,57.71,1.38,7.71,Liberal,121939,127,91.3,True,,,
+128,McMahon,Labor,Chris Bowen,59.02,-1.46,9.02,Liberal,120536,128,64.2,True,,,
+129,Mitchell,Liberal,Alex Hawke,46.19,6.68,3.81,Labor,122997,129,90.0,True,,,
+130,New England,Nationals,Barnaby Joyce,32.94,-1.85,17.06,Labor,131238,130,89.2,True,,,
+131,Newcastle,Labor,Sharon Claydon,70.79,2.85,15.8,Greens,126226,131,99.4,False,Labor,37.0,1804.0
+132,Page,Nationals,Kevin Hogan,40.71,1.36,9.29,Labor,129373,133,98.1,False,Nationals,46.0,1236.0
+133,Parkes,Nationals,Jamie Chaffey,37.03,5.18,12.97,Labor,130841,134,83.9,True,,,
+134,Parramatta,Labor,Andrew Charlton,62.55,8.83,12.55,Liberal,117501,135,75.3,True,,,
+135,Paterson,Labor,Meryl Swanson,56.89,4.29,6.89,Liberal,127926,136,90.9,True,,,
+136,Reid,Labor,Sally Sitou,62.01,6.82,12.01,Liberal,117810,137,100.0,False,Labor,35.0,2169.0
+137,Richmond,Labor,Justine Elliot,60.0,1.77,10.0,Nationals,126814,138,100.0,False,Labor,46.0,1376.0
+138,Riverina,Nationals,Michael Mccormack,37.38,-2.91,12.62,Labor,128537,139,75.4,True,,,
+139,Robertson,Labor,Gordon Reid,59.37,7.14,9.37,Liberal,114922,140,99.8,False,Labor,44.0,1591.0
+140,Shortland,Labor,Pat Conroy,61.51,5.51,11.51,Liberal,122971,141,96.9,False,Labor,43.0,1535.0
+141,Sydney,Labor,Tanya Plibersek,78.08,2.42,20.95,Greens,127445,142,86.2,True,,,
+142,Warringah,Independent,Zali Steggall,54.51,5.25,11.2,Liberal,130761,143,71.1,True,,,
+143,Watson,Labor,Tony Burke,72.86,7.7,16.52,Independent,116432,144,60.3,True,,,
+144,Wentworth,Independent,Allegra Spender,50.56,1.72,8.34,Liberal,127463,145,81.3,True,,,
+145,Werriwa,Labor,Anne Maree Stanley,56.77,1.43,6.77,Liberal,117790,146,83.6,True,,,
+146,Whitlam,Labor,Carol Berry,56.25,-2.06,6.25,Liberal,130093,147,90.4,True,,,
+201,Aston,Labor,Mary Doyle,53.43,6.04,3.43,Liberal,122459,201,91.5,True,,,
+202,Ballarat,Labor,Catherine King,60.66,-2.32,10.66,Liberal,116238,202,99.8,False,Labor,41.0,1445.0
+203,Bendigo,Labor,Lisa Chesters,51.4,,1.4,Nationals,120088,203,97.2,False,Labor,42.0,1433.0
+204,Bruce,Labor,Julian Hill,64.62,9.31,14.62,Liberal,127622,204,88.1,True,,,
+205,Calwell,Labor,Basem Abdo,64.71,2.32,5.08,Independent,115542,205,95.0,True,,,
+206,Casey,Liberal,Aaron Violi,47.11,-1.46,2.89,Labor,122351,206,96.8,False,Liberal,40.0,1884.0
+207,Chisholm,Labor,Carina Garland,55.7,2.37,5.7,Liberal,122733,207,67.3,True,,,
+208,Cooper,Labor,Ged Kearney,78.53,2.82,9.72,Greens,119909,208,96.4,False,Labor,37.0,1845.0
+209,Corangamite,Labor,Libby Coker,58.05,0.21,8.05,Liberal,114123,209,91.6,True,,,
+210,Corio,Labor,Richard Marles,63.23,0.74,13.23,Liberal,122756,210,94.7,True,,,
+211,Deakin,Labor,Matt Gregg,52.82,2.84,2.82,Liberal,126675,211,82.9,True,,,
+212,Dunkley,Labor,Jodie Belyea,57.08,0.31,7.08,Liberal,124350,212,85.3,True,,,
+213,Flinders,Liberal,Zoe Mckenzie,45.22,1.38,2.29,Independent,127540,213,91.8,True,,,
+214,Fraser,Labor,Daniel Mulino,72.02,5.46,9.23,Greens,124191,214,93.2,True,,,
+215,Gellibrand,Labor,Tim Watts,65.1,3.9,15.1,Liberal,118962,215,89.5,True,,,
+216,Gippsland,Nationals,Darren Chester,30.64,1.21,19.36,Labor,118075,216,100.0,False,Nationals,46.0,1238.0
+217,Goldstein,Liberal,Tim Wilson,46.03,-0.25,0.08,Independent,126139,217,90.6,True,,,
+218,Gorton,Labor,Alice Jordan-Baird,60.28,0.3,10.28,Liberal,129230,218,99.9,False,Labor,35.0,1927.0
+219,Hawke,Labor,Sam Rae,57.63,0.01,7.63,Liberal,118785,219,99.8,False,Labor,35.0,1738.0
+220,Holt,Labor,Cassandra Fernando,64.03,6.92,14.03,Liberal,112953,221,93.2,True,,,
+221,Hotham,Labor,Clare O'Neil,66.86,5.27,16.86,Liberal,118993,222,73.5,True,,,
+222,Indi,Independent,Helen Haines,43.34,-1.4,8.64,Liberal,120774,223,100.0,False,Independent,45.0,1367.0
+223,Isaacs,Labor,Mark Dreyfus,64.34,4.83,14.34,Liberal,120753,224,69.7,True,,,
+224,Jagajaga,Labor,Kate Thwaites,62.88,0.67,12.88,Liberal,121269,225,96.3,False,Labor,41.0,2109.0
+225,Kooyong,Independent,Monique Ryan,47.63,1.37,0.67,Liberal,124480,226,77.4,True,,,
+226,La Trobe,Liberal,Jason Wood,47.94,6.37,2.06,Labor,115425,227,93.8,True,,,
+227,Lalor,Labor,Joanne Ryan,63.21,0.42,13.21,Liberal,114496,228,89.3,True,,,
+228,Macnamara,Labor,Josh Burns,61.8,-0.37,11.8,Liberal,114579,229,96.0,False,Labor,36.0,2072.0
+229,Mallee,Nationals,Anne Webster,30.96,-0.05,19.04,Labor,121604,230,100.0,False,Nationals,45.0,1220.0
+230,Maribyrnong,Labor,Jo Briskey,62.65,-0.38,12.65,Liberal,123249,231,90.8,True,,,
+231,McEwen,Labor,Rob Mitchell,54.76,0.94,4.76,Liberal,117921,232,89.4,True,,,
+232,Melbourne,Labor,Sarah Witty,73.97,0.88,3.02,Greens,113369,233,83.2,True,,,
+233,Menzies,Labor,Gabriel Ng,51.08,0.66,1.08,Liberal,120989,234,72.8,True,,,
+234,Monash,Liberal,Mary Aldred,45.91,-1.19,4.09,Labor,116463,235,100.0,False,Liberal,46.0,1283.0
+235,Nicholls,Nationals,Sam Birrell,35.62,,14.38,Labor,121390,236,93.7,True,,,
+236,Scullin,Labor,Andrew Giles,64.29,-1.14,14.29,Liberal,114926,237,94.4,True,,,
+237,Wannon,Liberal,Dan Tehan,39.08,-2.27,3.27,Independent,121788,238,96.8,False,Liberal,46.0,1339.0
+238,Wills,Labor,Peter Khalil,80.86,3.77,1.43,Greens,125264,239,84.9,True,,,
+301,Blair,Labor,Shayne Neumann,55.71,0.48,5.71,Liberal National,142006,301,100.0,False,Labor,35.0,1576.0
+302,Bonner,Labor,Kara Cook,55.0,8.41,5.0,Liberal National,113498,302,100.0,False,Liberal National,38.0,2091.0
+303,Bowman,Liberal National,Henry Pike,47.57,3.08,2.43,Labor,122940,303,100.0,False,Liberal National,43.0,1767.0
+304,Brisbane,Labor,Madonna Jarrett,58.96,,8.96,Liberal National,127512,304,100.0,False,Greens,34.0,2114.0
+305,Capricornia,Liberal National,Michelle Landry,44.17,0.76,5.83,Labor,115141,305,100.0,False,Liberal National,38.0,1737.0
+306,Dawson,Liberal National,Andrew Willcox,38.17,-1.41,11.83,Labor,117202,306,100.0,False,Liberal National,39.0,1695.0
+307,Dickson,Labor,Ali France,55.99,7.69,5.99,Liberal National,119375,307,100.0,False,Liberal National,38.0,2059.0
+308,Fadden,Liberal National,Cameron Caldwell,43.12,3.75,6.88,Labor,135733,308,100.0,False,Liberal National,39.0,1680.0
+309,Fairfax,Liberal National,Ted O'Brien,46.77,5.72,3.23,Labor,130658,309,100.0,False,Liberal National,43.0,1605.0
+310,Fisher,Liberal National,Andrew Wallace,43.97,2.64,6.03,Labor,139064,310,100.0,False,Liberal National,43.0,1583.0
+311,Flynn,Liberal National,Colin Boyce,39.76,-6.42,10.24,Labor,117901,311,100.0,False,Liberal National,39.0,1530.0
+312,Forde,Labor,Rowan Holzberger,51.77,6.0,1.77,Liberal National,134005,312,100.0,False,Liberal National,35.0,1685.0
+313,Griffith,Labor,Renee Coffey,65.94,4.87,10.57,Greens,123916,313,100.0,False,Greens,34.0,2185.0
+314,Groom,Liberal National,Garth Hamilton,36.65,0.82,5.67,Independent,119008,314,100.0,False,Liberal National,38.0,1491.0
+315,Herbert,Liberal National,Phillip Thompson,36.59,-1.64,13.41,Labor,121280,315,100.0,False,Liberal National,35.0,1657.0
+316,Hinkler,Liberal National,David Batt,43.74,3.81,6.26,Labor,127702,316,100.0,False,Liberal National,49.0,1123.0
+317,Kennedy,Katter's Australian Party,Bob Katter,40.68,0.84,15.75,Liberal National,123696,317,100.0,False,Katter's Australian Party,40.0,1414.0
+318,Leichhardt,Labor,Matt Smith,56.06,9.5,6.06,Liberal National,122757,318,100.0,False,Liberal National,39.0,1513.0
+319,Lilley,Labor,Anika Wells,64.52,3.98,14.52,Liberal National,118593,319,100.0,False,Labor,37.0,1915.0
+320,Longman,Liberal National,Terry Young,49.89,2.97,0.11,Labor,142744,320,100.0,False,Liberal National,39.0,1451.0
+321,Maranoa,Liberal National,David Littleproud,26.04,-1.84,20.1,One Nation,115520,321,100.0,False,Liberal National,43.0,1237.0
+322,McPherson,Liberal National,Leon Rebello,45.56,4.9,4.44,Labor,121545,322,100.0,False,Liberal National,40.0,1736.0
+323,Moncrieff,Liberal National,Angie Bell,41.2,2.39,8.8,Labor,125713,323,100.0,False,Liberal National,40.0,1489.0
+324,Moreton,Labor,Julie-Ann Campbell,66.09,7.0,16.09,Liberal National,109260,324,100.0,False,Labor,36.0,1938.0
+325,Oxley,Labor,Milton Dick,69.19,7.6,19.19,Liberal National,122449,325,100.0,False,Labor,34.0,1843.0
+326,Petrie,Labor,Emma Comer,51.17,5.61,1.17,Liberal National,134359,326,100.0,False,Liberal National,39.0,1640.0
+327,Rankin,Labor,Jim Chalmers,65.55,6.46,15.55,Liberal National,114950,327,100.0,False,Labor,34.0,1610.0
+328,Ryan,Greens,Elizabeth Watson-Brown,57.82,5.4,3.27,Liberal National,114860,328,100.0,False,Greens,36.0,2301.0
+329,Wide Bay,Liberal National,Llew O'Brien,42.37,3.71,7.63,Labor,123153,329,100.0,False,Liberal National,49.0,1213.0
+330,Wright,Liberal National,Scott Buchholz,42.02,2.91,7.98,Labor,140286,330,100.0,False,Liberal National,39.0,1797.0
+401,Adelaide,Labor,Steve Georganas,69.07,7.16,19.07,Liberal,131436,401,100.0,False,Labor,36.0,1662.0
+402,Barker,Liberal,Tony Pasin,37.02,3.64,12.98,Labor,127045,402,100.0,False,Liberal,45.0,1257.0
+403,Boothby,Labor,Louise Miller-Frost,61.1,7.82,11.1,Liberal,129524,403,100.0,False,Labor,42.0,1643.0
+404,Grey,Liberal,Tom Venning,45.36,5.43,4.64,Labor,128707,404,100.0,False,Liberal,45.0,1193.0
+405,Hindmarsh,Labor,Mark Butler,66.35,7.4,16.35,Liberal,131379,405,100.0,False,Labor,42.0,1520.0
+406,Kingston,Labor,Amanda Rishworth,70.74,4.39,20.74,Liberal,127919,406,100.0,False,Labor,40.0,1445.0
+407,Makin,Labor,Tony Zappia,64.66,3.86,14.66,Liberal,123639,407,100.0,False,Labor,39.0,1515.0
+408,Mayo,Centre Alliance,Rebekha Sharkie,54.98,3.39,14.89,Labor,137818,408,100.0,False,Centre Alliance,46.0,1468.0
+409,Spence,Labor,Matt Burnell,65.34,2.44,15.34,Liberal,138898,409,100.0,False,Labor,35.0,1278.0
+410,Sturt,Labor,Claire Clutterham,56.62,7.07,6.62,Liberal,130300,410,100.0,False,Liberal,41.0,1714.0
+501,Brand,Labor,Madeleine King,66.92,-0.15,16.92,Liberal,112457,501,86.6,True,,,
+502,Bullwinkel,Labor,Trish Cook,50.51,-2.84,0.51,Liberal,121364,509,43.1,True,,,
+503,Burt,Labor,Matt Keogh,65.71,2.42,15.71,Liberal,119997,502,86.3,True,,,
+504,Canning,Liberal,Andrew Hastie,43.45,-5.35,6.55,Labor,119262,503,79.0,True,,,
+505,Cowan,Labor,Anne Aly,63.63,3.69,13.63,Liberal,116491,504,76.6,True,,,
+506,Curtin,Independent,Kate Chaney,47.84,3.48,3.27,Liberal,117244,505,94.9,True,,,
+507,Durack,Liberal,Melissa Price,39.85,-5.49,10.15,Labor,119942,506,90.3,True,,,
+508,Forrest,Liberal,Ben Small,47.76,1.95,2.24,Labor,117485,507,96.1,False,Liberal,42.0,1541.0
+509,Fremantle,Labor,Josh Wilson,68.68,1.75,0.69,Independent,118331,508,94.4,True,,,
+510,Hasluck,Labor,Tania Lawrence,65.97,5.93,15.97,Liberal,113257,509,56.9,True,,,
+511,Moore,Labor,Tom French,52.89,3.8,2.89,Liberal,121758,510,93.3,True,,,
+512,O'Connor,Liberal,Rick Wilson,36.72,-6.59,13.28,Labor,122006,511,94.1,True,,,
+513,Pearce,Labor,Tracey Roberts,56.44,-2.4,6.44,Liberal,115275,512,83.3,True,,,
+514,Perth,Labor,Patrick Gorman,66.51,2.09,16.51,Liberal,114458,513,89.2,True,,,
+515,Swan,Labor,Zaneta Mascarenhas,63.99,4.56,13.99,Liberal,116105,514,80.7,True,,,
+516,Tangney,Labor,Sam Lim,56.99,4.14,6.99,Liberal,122584,515,92.1,True,,,
+601,Bass,Labor,Jess Teesdale,58.01,9.44,8.01,Liberal,80378,601,100.0,False,Liberal,41.0,1290.0
+602,Braddon,Labor,Anne Urquhart,57.2,15.23,7.2,Liberal,84244,602,100.0,False,Liberal,45.0,1194.0
+603,Clark,Independent,Andrew Wilkie,70.89,3.65,20.38,Labor,74304,603,100.0,False,Independent,37.0,1573.0
+604,Franklin,Labor,Julie Collins,69.44,5.74,7.78,Independent,83693,604,100.0,False,Labor,41.0,1536.0
+605,Lyons,Labor,Rebecca White,61.58,10.66,11.58,Liberal,88977,605,100.0,False,Labor,44.0,1240.0
+701,Lingiari,Labor,Marion Scrymgour,58.13,6.53,8.13,Country Liberal,76817,701,100.0,False,Labor,32.0,1903.0
+702,Solomon,Labor,Luke John Gosling,51.31,-7.09,1.31,Country Liberal,78702,702,100.0,False,Labor,34.0,2171.0
+801,Bean,Labor,David Smith,69.29,6.34,0.34,Independent,113876,801,100.0,False,Labor,38.0,2322.0
+802,Canberra,Labor,Alicia Payne,76.42,3.96,19.52,Greens,102942,802,100.0,False,Labor,35.0,2419.0
+803,Fenner,Labor,Andrew Leigh,72.08,6.39,22.08,Liberal,105428,803,100.0,False,Labor,34.0,2357.0
